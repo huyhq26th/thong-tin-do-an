@@ -3,139 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thông tin sinh viên thực hiện đồ án</title>
+    <title>Thông tin đồ án</title>
     <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-            background-color: #F8FAFC;
-            color: #1E293B;
-            line-height: 1.6;
-            padding: 16px;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 15px;
         }
-        .card {
-            max-width: 520px;
-            margin: 12px auto;
-            background: #FFFFFF;
-            border-radius: 14px;
-            overflow: hidden;
-            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
-            border: 1px solid #E2E8F0;
-        }
-        .header {
-            background-color: #0F766E;
-            color: #FFFFFF;
-            padding: 24px 20px;
-            text-align: center;
-        }
-        .avatar {
-            width: 96px;
-            height: 96px;
-            border-radius: 50%;
-            object-fit: cover;
-            object-position: center top;
-            border: 3px solid #FFFFFF;
-            margin-bottom: 12px;
-            background-color: #CCFBF1;
-        }
-        .header h1 {
-            font-size: 20px;
-            letter-spacing: 0.5px;
-            margin-bottom: 6px;
-        }
-        .header p {
-            font-size: 13px;
-            color: #CCFBF1;
-        }
-        .content {
+        .khung {
+            max-width: 500px;
+            margin: auto;
+            background: #ffffff;
+            border: 1px solid #cccccc;
             padding: 20px;
         }
-        .section-title {
+        .dau-trang {
+            text-align: center;
+            border-bottom: 2px solid #2196F3;
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+        }
+        .dau-trang img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #2196F3;
+        }
+        h2 {
+            color: #2196F3;
+            margin: 10px 0 5px 0;
+            font-size: 20px;
+        }
+        h3 {
+            color: #333333;
+            font-size: 15px;
+            margin-top: 15px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
             font-size: 14px;
-            font-weight: 700;
-            color: #0F766E;
-            text-transform: uppercase;
-            margin-top: 18px;
-            margin-bottom: 10px;
-            padding-bottom: 4px;
-            border-bottom: 1px solid #E2E8F0;
         }
-        .section-title:first-child {
-            margin-top: 0;
-        }
-        .info-row {
-            display: flex;
-            justify-content: space-between;
-            padding: 6px 0;
-            font-size: 14px;
-            border-bottom: 1px dashed #F1F5F9;
-        }
-        .info-label {
-            color: #64748B;
-        }
-        .info-value {
-            font-weight: 600;
-            color: #0F172A;
-            text-align: right;
+        td {
+            padding: 6px 4px;
+            border-bottom: 1px solid #eeeeee;
         }
         ul {
-            padding-left: 18px;
+            padding-left: 20px;
             font-size: 14px;
-            color: #334155;
-        }
-        li {
-            margin-bottom: 6px;
-        }
-        .footer {
-            background-color: #F1F5F9;
-            text-align: center;
-            padding: 12px;
-            font-size: 12px;
-            color: #64748B;
+            line-height: 1.6;
         }
     </style>
 </head>
 <body>
-    <div class="card">
-        <div class="header">
-            <!-- Nếu ảnh tải lên là đuôi .png thì sửa thành src="avatar.png" -->
-           <img src="avatar.png" alt="Hoàng Quang Huy" class="avatar">
-            <h1>ĐỒ ÁN LẬP TRÌNH ANDROID</h1>
-            <p>Ứng dụng Quản lý Học sinh Mầm non</p>
+    <div class="khung">
+        <div class="dau-trang">
+            <img src="avatar.png" alt="Avatar">
+            <h2>ĐỒ ÁN LẬP TRÌNH ANDROID</h2>
+            <p>Quản lý học sinh mầm non</p>
         </div>
 
-        <div class="content">
-            <div class="section-title">Thông tin sinh viên</div>
-            <div class="info-row">
-                <span class="info-label">Họ và tên</span>
-                <span class="info-value">Hoàng Quang Huy</span>
-            </div>
-            <div class="info-row">
-                <span class="info-label">Mã sinh viên</span>
-                <span class="info-value">26TH3923</span>
-            </div>
-            <div class="info-row">
-                <span class="info-label">Môn học</span>
-                <span class="info-value">Lập trình thiết bị di động</span>
-            </div>
+        <h3>Thông tin sinh viên</h3>
+        <table>
+            <tr>
+                <td>Họ và tên:</td>
+                <td><b>Hoàng Quang Huy</b></td>
+            </tr>
+            <tr>
+                <td>Mã sinh viên:</td>
+                <td><b>26TH3923</b></td>
+            </tr>
+            <tr>
+                <td>Môn học:</td>
+                <td><b>Lập trình thiết bị di động</b></td>
+            </tr>
+        </table>
 
-            <div class="section-title">Chức năng & Kỹ thuật áp dụng</div>
-            <ul>
-                <li><strong>LinearLayout:</strong> Bố cục giao diện dọc, ngang tối giản và dễ sử dụng.</li>
-                <li><strong>Xử lý sự kiện:</strong> Kết hợp thuộc tính <code>onClick</code> trong XML và <code>setOnClickListener</code> trong Java.</li>
-                <li><strong>RecyclerView:</strong> Hiển thị danh sách trẻ mầm non kèm ảnh đại diện.</li>
-                <li><strong>ListView:</strong> Điểm danh hằng ngày, tô đỏ trẻ nghỉ và tự động tính tiền ăn.</li>
-                <li><strong>Intent:</strong> Chuyển màn hình, nhận kết quả trả về, gọi điện (<code>ACTION_DIAL</code>), nhắn tin (<code>ACTION_SENDTO</code>) và mở trang web (<code>ACTION_VIEW</code>).</li>
-            </ul>
-        </div>
-
-        <div class="footer">
-            Dự án: quanlyhocsinhmamnon • Năm 2026
-        </div>
+        <h3>Các chức năng chính</h3>
+        <ul>
+            <li>Hiển thị danh sách học sinh bằng RecyclerView</li>
+            <li>Thêm, sửa, xóa thông tin trẻ</li>
+            <li>Điểm danh bằng ListView và tính tiền ăn</li>
+            <li>Gọi điện, nhắn tin cho phụ huynh và mở web bằng Intent</li>
+        </ul>
     </div>
 </body>
 </html>
