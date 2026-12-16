@@ -32,6 +32,16 @@
             padding: 24px 20px;
             text-align: center;
         }
+        .avatar {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center top;
+            border: 3px solid #FFFFFF;
+            margin-bottom: 12px;
+            background-color: #CCFBF1;
+        }
         .header h1 {
             font-size: 20px;
             letter-spacing: 0.5px;
@@ -92,6 +102,8 @@
 <body>
     <div class="card">
         <div class="header">
+            <!-- Nếu ảnh tải lên là đuôi .png thì sửa thành src="avatar.png" -->
+            <img src="avatar.jpg" alt="Hoàng Quang Huy" class="avatar">
             <h1>ĐỒ ÁN LẬP TRÌNH ANDROID</h1>
             <p>Ứng dụng Quản lý Học sinh Mầm non</p>
         </div>
@@ -107,16 +119,8 @@
                 <span class="info-value">26TH3923</span>
             </div>
             <div class="info-row">
-                <span class="info-label">Lớp</span>
-                <span class="info-value">[Điền tên lớp của bạn]</span>
-            </div>
-            <div class="info-row">
                 <span class="info-label">Môn học</span>
                 <span class="info-value">Lập trình thiết bị di động</span>
-            </div>
-            <div class="info-row">
-                <span class="info-label">Giảng viên HD</span>
-                <span class="info-value">[Điền tên giảng viên]</span>
             </div>
 
             <div class="section-title">Chức năng & Kỹ thuật áp dụng</div>
